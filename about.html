@@ -2,6 +2,8 @@
 <head>
 <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
 <link rel="stylesheet" href="style.css">
+<title>關於｜外傘頂洲共和國</title>
+<meta name="description" content="外傘頂洲共和國的歷史、政治、旗幟與紋章、地理：由外傘頂洲、箔子寮汕與統汕洲組成的沙洲共和國。">
 </head>
 <body>
 
@@ -16,10 +18,13 @@
  <nav class="page-nav">
   <a href="https://caisancho.github.io/" class="nav-btn ">HOME 首頁</a>
   <a href="about.html" class="nav-btn active">ABOUT 關於</a>
+  <a href="government.html" class="nav-btn">GOVERNMENT 政府</a>
+  <a href="elections.html" class="nav-btn">ELECTIONS 選舉</a>
   <a href="law.html" class="nav-btn">LAW 法規</a>
   <a href="news.html" class="nav-btn">NEWS 最新消息</a>
+  <a href="gazette.html" class="nav-btn">GAZETTE 公報</a>
   <a href="others.html" class="nav-btn">OTHERS 其他</a>
-  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" class="nav-btn">MICROWIKI 微基</a>
+  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho" class="nav-btn">MICROWIKI 微基</a>
 </nav>
 
 <section class="main-text">
@@ -63,7 +68,7 @@
 外傘頂洲介於澎湖水道與東石潟湖之間，南端由北回歸線貫穿，島嶼由濁水溪及其支流沖積而成，自西南而東北分別為外傘頂洲、箔子寮汕以及統汕洲，依據當前沙土流失速度估算，外傘頂洲島體最快2028年，最晚於2060年將會完全消失。
 <br><br>
   <div class="map-frame-container">
-    <iframe
+    <iframe title="外傘頂洲疆域地圖"
       src="https://caisancho.github.io/map.html?v=2"
       width="100%" height="400" style="border:none; border-radius:8px;"></iframe>
   </div>
@@ -74,7 +79,7 @@
 </div>
 
 <script>
-  const track = document.getElementById("track");
+  const track = document.querySelector(".marquee-track");
   let isDown = false;
   let startX = 0;
   let currentTranslate = 0;
@@ -93,7 +98,7 @@
     animationFrame = requestAnimationFrame(animate);
   }
 
-  document.getElementById("marquee").addEventListener("mousedown", (e) => {
+  document.querySelector(".smooth-marquee").addEventListener("mousedown", (e) => {
     isDown = true;
     startX = e.pageX;
     cancelAnimationFrame(animationFrame);
@@ -125,11 +130,12 @@ animationFrame = requestAnimationFrame(animate);
 
 <footer class="caisancho-footer">
   <img src="images/footerflag.png" class="footer-flag">
-  <p class="copyright">Copyright © 2025 Gôa-Sòaⁿ-Téng-Chiu kióng-hô-kok</p>
+  <p class="copyright">Copyright © 2025–2026 Gôa-Sòaⁿ-Téng-Chiu kióng-hô-kok</p>
   <div class="footer-links">
-    <a href="https://micronations.wiki/wiki/Republic_of_Caisancho">MICROWIKI 微基</a> |
-    <a href="https://www.facebook.com/Caisancho.gov">FACEBOOK 面冊</a> |
-    <a href="https://www.threads.com/@caisancho">THREADS 串串</a>
+    <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho">MICROWIKI 微基</a> |
+    <a href="https://www.facebook.com/Caisancho.gov" aria-label="Facebook：外傘頂洲共和國">FACEBOOK 面冊</a> |
+    <a href="https://www.threads.com/@caisancho" aria-label="Threads @caisancho">THREADS 串串</a> |
+    <a href="https://x.com/caisancho_gov" aria-label="X @caisancho_gov">X 推特</a>
   </div>
 </footer>
   

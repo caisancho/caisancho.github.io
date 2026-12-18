@@ -285,3 +285,103 @@ background-image: ;}
   color: #555;
   margin-top: 0.5em;
 }
+
+/* ===== caisancho-update-v3：修復＋政府／選舉／公報頁樣式（接在 style.css 最後面） ===== */
+
+/* 跑馬燈防橫向溢出：保留多語國名，字級用 clamp 收斂 */
+html, body {
+  overflow-x: hidden;
+}
+
+.smooth-marquee {
+  overflow: hidden;
+  max-width: 100vw;
+}
+
+.marquee-track span {
+  font-size: clamp(2.5rem, 8vw, 7rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+/* 導覽列手機版：自動換行、不逐字斷行、字級與 padding 用 clamp */
+.page-nav {
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+}
+
+.page-nav .nav-btn {
+  flex: 1 1 auto;
+  white-space: nowrap;
+  word-break: keep-all;
+  font-size: clamp(0.8rem, 2.5vw, 1rem);
+  padding: clamp(0.25rem, 1vw, 0.45rem) clamp(0.5rem, 2vw, 0.9rem);
+}
+
+/* 即時消息：文字允許換行不截斷，切換鈕加大好點 */
+.simple-news-text {
+  white-space: normal;
+  overflow-x: visible;
+  overflow-wrap: anywhere;
+}
+
+.news-btn {
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+  flex-shrink: 0;
+}
+
+/* 政府／選舉／公報頁（沿用 v2） */
+.gov-title {
+  font-size: 1.6rem;
+  color: #906B3E;
+  border-bottom: 2px solid #C3A06F;
+  padding-bottom: 0.4rem;
+}
+
+.gov-heading {
+  font-size: 1.2rem;
+  color: #333F50;
+  margin-top: 1.5rem;
+}
+
+.gov-subheading {
+  font-size: 1rem;
+  color: #8C3B3B;
+  margin: 1rem 0 0.4rem;
+}
+
+.gov-note {
+  font-size: 0.85rem;
+  color: #767171;
+}
+
+.gov-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.gov-table th {
+  background: #FAFAFA;
+  color: #906B3E;
+  border: 1px solid #C3A06F;
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.gov-table td {
+  border: 1px solid #ddd;
+  padding: 0.4rem 0.6rem;
+}
+
+.gazette-list {
+  line-height: 1.9;
+  padding-left: 1.2rem;
+}

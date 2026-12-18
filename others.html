@@ -2,6 +2,8 @@
 <head>
 <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
 <link rel="stylesheet" href="style.css">
+<title>其他｜外傘頂洲共和國</title>
+<meta name="description" content="外傘頂洲共和國的外部連結與資源：Threads、MicroWiki、Facebook、X。">
 </head>
 <body>
 
@@ -16,12 +18,27 @@
 <nav class="page-nav">
   <a href="https://caisancho.github.io/" class="nav-btn">HOME 首頁</a>
   <a href="about.html" class="nav-btn">ABOUT 關於</a>
+  <a href="government.html" class="nav-btn">GOVERNMENT 政府</a>
+  <a href="elections.html" class="nav-btn">ELECTIONS 選舉</a>
   <a href="law.html" class="nav-btn">LAW 法規</a>
   <a href="news.html" class="nav-btn">NEWS 最新消息</a>
+  <a href="gazette.html" class="nav-btn">GAZETTE 公報</a>
   <a href="others.html" class="nav-btn active">OTHERS 其他</a>
-  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" class="nav-btn">MICROWIKI 微基</a>
+  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho" class="nav-btn">MICROWIKI 微基</a>
 </nav>
-施工中請注意安全
+<!-- caisancho-update-v3: others -->
+<section class="main-text">
+  <h1 class="gov-title">其他</h1>
+  <p>共和國在其他地方的據點。沙洲只有一塊，帳號可以有很多個。</p>
+  <ul class="gazette-list">
+    <li><a href="https://www.threads.com/@caisancho" aria-label="Threads @caisancho">THREADS 串串</a>——@caisancho，外傘頂洲共和國 Caisancho.gov，選舉投票與即時消息都在這裡。</li>
+    <li><a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho">MICROWIKI 微基</a>——微國家百科上的共和國條目。</li>
+    <li><a href="https://www.facebook.com/Caisancho.gov" aria-label="Facebook：外傘頂洲共和國">FACEBOOK 面冊</a>——未登入時可能看不到內容，屬正常現象，不是被消失。</li>
+    <li><a href="https://x.com/caisancho_gov" aria-label="X @caisancho_gov">X 推特</a>——@caisancho_gov。</li>
+  </ul>
+  <p class="gov-note">首都、元首、貨幣：待補。問就是還在沙洲上找。</p>
+</section>
+<!-- /caisancho-update-v3: others -->
     <video autoplay muted loop playsinline preload="auto" class="locked-video">
   <source src="images/flagwaving.webm" type="video/webm">
   您的瀏覽器不支援 WebM 格式。
@@ -30,7 +47,7 @@
 </div>
 
 <script>
-  const track = document.getElementById("track");
+  const track = document.querySelector(".marquee-track");
   let isDown = false;
   let startX = 0;
   let currentTranslate = 0;
@@ -50,7 +67,7 @@
     animationFrame = requestAnimationFrame(animate);
   }
 
-  document.getElementById("marquee").addEventListener("mousedown", (e) => {
+  document.querySelector(".smooth-marquee").addEventListener("mousedown", (e) => {
     isDown = true;
     startX = e.pageX;
     cancelAnimationFrame(animationFrame);
@@ -83,11 +100,11 @@ animationFrame = requestAnimationFrame(animate);
 
 <footer class="caisancho-footer">
   <img src="images/footerflag.png" class="footer-flag">
-  <p class="copyright">Copyright © 2025 Gôa-Sòaⁿ-Téng-Chiu kióng-hô-kok</p>
+  <p class="copyright">Copyright © 2025–2026 Gôa-Sòaⁿ-Téng-Chiu kióng-hô-kok</p>
   <div class="footer-links">
-    <a href="https://micronations.wiki/wiki/Republic_of_Caisancho">MICROWIKI 微基</a> |
-    <a href="https://www.facebook.com/Caisancho.gov">FACEBOOK 面冊</a> |
-    <a href="https://www.threads.com/@caisancho">THREADS 串串</a>
+    <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho">MICROWIKI 微基</a> |
+    <a href="https://www.facebook.com/Caisancho.gov" aria-label="Facebook：外傘頂洲共和國">FACEBOOK 面冊</a> |
+    <a href="https://www.threads.com/@caisancho" aria-label="Threads @caisancho">THREADS 串串</a>
   </div>
 </footer>
   

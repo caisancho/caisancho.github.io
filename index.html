@@ -2,6 +2,8 @@
 <head>
 <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
 <link rel="stylesheet" href="style.css">
+<title>外傘頂洲共和國｜Republic of Caisancho</title>
+<meta name="description" content="外傘頂洲共和國官網：臺灣海峽上的微國家，2021 年 3 月 3 日宣告獨立。疆域地圖、即時消息、政府與選舉資訊。">
 </head>
 <body>
 
@@ -14,7 +16,7 @@
 <div class="angled-box">
 <p>
   
-<a class="weatherwidget-io" href="https://forecast7.com/zh-tw/23d62120d16/kouhu/" data-label_1="外傘頂洲即時天氣" data-label_2="未來五日預報" data-font="微軟正黑體 (Microsoft JhengHei)" data-days="5" data-theme="pure" data-basecolor="rgba(0, 0, 0, 0) data-accent="rgba(0, 0, 0, 0)" data-textcolor="#C4A16F" data-highcolor="#8C3B3B" data-lowcolor="#333F50" data-suncolor="#C4A16F" data-raincolor="#333F50" >外傘頂洲即時天氣 未來五日預報</a>
+<a class="weatherwidget-io" href="https://forecast7.com/zh-tw/23d62120d16/kouhu/" data-label_1="外傘頂洲即時天氣（口湖）" data-label_2="未來五日預報" data-font="微軟正黑體 (Microsoft JhengHei)" data-days="5" data-theme="pure" data-basecolor="rgba(0, 0, 0, 0)" data-accent="rgba(0, 0, 0, 0)" data-textcolor="#C4A16F" data-highcolor="#8C3B3B" data-lowcolor="#333F50" data-suncolor="#C4A16F" data-raincolor="#333F50" >外傘頂洲即時天氣（口湖） 未來五日預報</a>
 <script>
 !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
 </script>
@@ -22,29 +24,34 @@
 <nav class="page-nav">
   <a href="https://caisancho.github.io/" class="nav-btn active">HOME 首頁</a>
   <a href="about.html" class="nav-btn">ABOUT 關於</a>
+  <a href="government.html" class="nav-btn">GOVERNMENT 政府</a>
+  <a href="elections.html" class="nav-btn">ELECTIONS 選舉</a>
   <a href="law.html" class="nav-btn">LAW 法規</a>
   <a href="news.html" class="nav-btn">NEWS 最新消息</a>
+  <a href="gazette.html" class="nav-btn">GAZETTE 公報</a>
   <a href="others.html" class="nav-btn">OTHERS 其他</a>
-  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" class="nav-btn">MICROWIKI 微基</a>
+  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho" class="nav-btn">MICROWIKI 微基</a>
 </nav>
 
   <div class="simple-news-bar">
   <span class="news-label"> 即時消息 </span>
   <div class="simple-news-text fade" id="simple-news-text">
-    政治／洲民代表會無異議通過「中華民國還未死透決議文」。
-  </div>
-  <button class="news-btn" onclick="prevNews()">‹</button>
-  <button class="news-btn" onclick="nextNews()">›</button>
+2026-11-13 核電／核電民意調查結果：同意 31%、不同意 52%、無明確意見 17%，共 52 票。
+</div>
+  <button class="news-btn" onclick="prevNews()" aria-label="上一則即時消息">‹</button>
+  <button class="news-btn" onclick="nextNews()" aria-label="下一則即時消息">›</button>
 </div>
 
 <script>
 const newsList = [
-  " 國防／洲公所指我全程掌握臺海巡五月份於外傘頂洲外海實彈射擊訓練。",
-  " 交通／洲公所公布新規，將不會敷設道路以華據時期威權象徵命名。",
-  " 國際／我駐臺辦事處宣告不紀念10/25，正式稱作「臺灣再殖民日」。",
-  " 國內／中央政府籲國人向國際社會表達重視外傘頂洲沙源問題之訴求。",
-  " 政治／洲民代表會無異議通過「中華民國還未死透決議文」。",
-  " 外交／中央政府正式將「宇宙是一片披撒」原則納入政策參考。"
+"2026-11-13 核電／核電民意調查結果：同意 31%、不同意 52%、無明確意見 17%，共 52 票。",
+"2026-10-28 政治／第二屆洲代選結果公布：社民黨 5 席、獨立黨 4 席、傘連 1 席、自救會 1 席，無單一政黨過半。",
+"日期待補 政治／洲民代表會無異議通過「中華民國還未死透決議文」。",
+"日期待補 國防／洲公所指我全程掌握臺海巡五月份於外傘頂洲外海實彈射擊訓練。",
+"日期待補 交通／洲公所公布新規，將不會敷設道路以華據時期威權象徵命名。",
+"日期待補 國際／我駐臺辦事處宣告不紀念10/25，正式稱作「臺灣再殖民日」。",
+"日期待補 國內／中央政府籲國人向國際社會表達重視外傘頂洲沙源問題之訴求。",
+"日期待補 外交／中央政府正式將「宇宙是一片披撒」原則納入政策參考。"
 ];
 let currentIndex = 0;
 const textElem = document.getElementById("simple-news-text");
@@ -75,7 +82,7 @@ function prevNews() {
   <section class="map-box">
 <font color="#C4A16F"><b>▶ 外傘頂洲疆域地圖 ◀</b></font><br>
   <div class="map-frame-container">
-    <iframe
+    <iframe title="外傘頂洲疆域地圖"
       src="https://caisancho.github.io/map.html?v=2"
       width="100%" height="400" style="border:none; border-radius:8px;"></iframe>
   </div>
@@ -104,16 +111,16 @@ function prevNews() {
   }
 </script>
 <nav class="page-nav">
-  <a href="https://www.threads.com/@caisancho" class="nav-btn">THREADS 串串</a>
-  <a href="https://www.facebook.com/Caisancho.gov" class="nav-btn">FACEBOOK 面冊</a>
+  <a href="https://www.threads.com/@caisancho" aria-label="Threads @caisancho" class="nav-btn">THREADS 串串</a>
+  <a href="https://www.facebook.com/Caisancho.gov" aria-label="Facebook：外傘頂洲共和國" class="nav-btn">FACEBOOK 面冊</a>
   <a href="https://x.com/caisancho" class="nav-btn">TWITTER 推特</a>
-  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" class="nav-btn">MICROWIKI 微基</a>
+  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho" class="nav-btn">MICROWIKI 微基</a>
 </nav>
   </p>
 </div>
 
 <script>
-  const track = document.getElementById("track");
+  const track = document.querySelector(".marquee-track");
   let isDown = false;
   let startX = 0;
   let currentTranslate = 0;
@@ -128,7 +135,7 @@ function prevNews() {
     track.style.transform = `translateX(${currentTranslate}px)`;
     animationFrame = requestAnimationFrame(animate);
   }
-  document.getElementById("marquee").addEventListener("mousedown", (e) => {
+  document.querySelector(".smooth-marquee").addEventListener("mousedown", (e) => {
     isDown = true;
     startX = e.pageX;
     cancelAnimationFrame(animationFrame);
@@ -157,11 +164,12 @@ animationFrame = requestAnimationFrame(animate);
 
 <footer class="caisancho-footer">
   <img src="images/footerflag.png" class="footer-flag">
-  <p class="copyright">Copyright © 2025 Gôa-Sòaⁿ-Téng-Chiu kióng-hô-kok</p>
+  <p class="copyright">Copyright © 2025–2026 Gôa-Sòaⁿ-Téng-Chiu kióng-hô-kok</p>
   <div class="footer-links">
-    <a href="https://micronations.wiki/wiki/Republic_of_Caisancho">MICROWIKI 微基</a> |
-    <a href="https://www.facebook.com/Caisancho.gov">FACEBOOK 面冊</a> |
-    <a href="https://www.threads.com/@caisancho">THREADS 串串</a>
+    <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho">MICROWIKI 微基</a> |
+    <a href="https://www.facebook.com/Caisancho.gov" aria-label="Facebook：外傘頂洲共和國">FACEBOOK 面冊</a> |
+    <a href="https://www.threads.com/@caisancho" aria-label="Threads @caisancho">THREADS 串串</a> |
+    <a href="https://x.com/caisancho_gov" aria-label="X @caisancho_gov">X 推特</a>
   </div>
 </footer>
   

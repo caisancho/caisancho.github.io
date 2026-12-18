@@ -2,6 +2,8 @@
 <head>
 <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
 <link rel="stylesheet" href="style.css">
+<title>最新消息｜外傘頂洲共和國</title>
+<meta name="description" content="外傘頂洲共和國最新消息：洲代選結果、公投與政府公告。">
 </head>
 <body>
 
@@ -16,12 +18,25 @@
 <nav class="page-nav">
   <a href="https://caisancho.github.io/" class="nav-btn">HOME 首頁</a>
   <a href="about.html" class="nav-btn">ABOUT 關於</a>
+  <a href="government.html" class="nav-btn">GOVERNMENT 政府</a>
+  <a href="elections.html" class="nav-btn">ELECTIONS 選舉</a>
   <a href="law.html" class="nav-btn">LAW 法規</a>
   <a href="news.html" class="nav-btn active">NEWS 最新消息</a>
+  <a href="gazette.html" class="nav-btn">GAZETTE 公報</a>
   <a href="others.html" class="nav-btn">OTHERS 其他</a>
-  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" class="nav-btn">MICROWIKI 微基</a>
+  <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho" class="nav-btn">MICROWIKI 微基</a>
 </nav>
-施工中請注意安全
+<!-- caisancho-update-v3: news -->
+<section class="main-text">
+  <h1 class="gov-title">最新消息</h1>
+  <ul class="gazette-list">
+    <li><time datetime="2026-11-13">2026-11-13</time>　核電民意調查結果：是否支持政府使用核電振興經濟以廢除非核家園能源政策——同意 31%、不同意 52%、無明確意見 17%，共 52 票。<a href="https://www.threads.com/@caisancho/post/DfrTIDxAZKh">Threads 原始投票</a></li>
+    <li><time datetime="2026-10-28">2026-10-28</time>　第二屆洲代選結果公布：總票數 334，社會民主黨 41.5%／5 席、外傘頂洲獨立黨 41%／4 席、傘連 10%／1 席、洲民自救會 8%／1 席；任期一年，無單一政黨過半。<a href="https://www.threads.com/@caisancho/post/DfAQ5nTE2lB">Threads 結果貼文</a></li>
+    <li>日期待補　政治／洲民代表會無異議通過「中華民國還未死透決議文」。（日期與全文待補，見<a href="gazette.html">政府公報</a>）</li>
+  </ul>
+  <p class="gov-note">更即時的消息在 <a href="https://www.threads.com/@caisancho" aria-label="Threads @caisancho">Threads @caisancho</a>。</p>
+</section>
+<!-- /caisancho-update-v3: news -->
     <video autoplay muted loop playsinline preload="auto" class="locked-video">
   <source src="images/flagwaving.webm" type="video/webm">
   您的瀏覽器不支援 WebM 格式。
@@ -30,7 +45,7 @@
 </div>
 
 <script>
-  const track = document.getElementById("track");
+  const track = document.querySelector(".marquee-track");
   let isDown = false;
   let startX = 0;
   let currentTranslate = 0;
@@ -50,7 +65,7 @@
     animationFrame = requestAnimationFrame(animate);
   }
 
-  document.getElementById("marquee").addEventListener("mousedown", (e) => {
+  document.querySelector(".smooth-marquee").addEventListener("mousedown", (e) => {
     isDown = true;
     startX = e.pageX;
     cancelAnimationFrame(animationFrame);
@@ -83,11 +98,12 @@ animationFrame = requestAnimationFrame(animate);
 
 <footer class="caisancho-footer">
   <img src="images/footerflag.png" class="footer-flag">
-  <p class="copyright">Copyright © 2025 Gôa-Sòaⁿ-Téng-Chiu kióng-hô-kok</p>
+  <p class="copyright">Copyright © 2025–2026 Gôa-Sòaⁿ-Téng-Chiu kióng-hô-kok</p>
   <div class="footer-links">
-    <a href="https://micronations.wiki/wiki/Republic_of_Caisancho">MICROWIKI 微基</a> |
-    <a href="https://www.facebook.com/Caisancho.gov">FACEBOOK 面冊</a> |
-    <a href="https://www.threads.com/@caisancho">THREADS 串串</a>
+    <a href="https://micronations.wiki/wiki/Republic_of_Caisancho" aria-label="MicroWiki：Republic of Caisancho">MICROWIKI 微基</a> |
+    <a href="https://www.facebook.com/Caisancho.gov" aria-label="Facebook：外傘頂洲共和國">FACEBOOK 面冊</a> |
+    <a href="https://www.threads.com/@caisancho" aria-label="Threads @caisancho">THREADS 串串</a> |
+    <a href="https://x.com/caisancho_gov" aria-label="X @caisancho_gov">X 推特</a>
   </div>
 </footer>
   

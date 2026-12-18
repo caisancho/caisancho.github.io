@@ -28,6 +28,7 @@
   display: inline-block;
 }
   </style>
+<meta name="description" content="外傘頂洲疆域地圖：沙洲本體、塭港堆燈塔與領海基線。">
 </head>
 <body>
 <div id="map"></div>
@@ -37,7 +38,7 @@
   var map = L.map('map').setView([23.5, 120.1], 11);
 
   // 使用 CartoDB Light 白底樣式
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors & Carto',
     subdomains: 'abcd',
     maxZoom: 19
